@@ -1,0 +1,494 @@
+[
+  {
+    "id": "FAR",
+    "name": "Federal Acquisition Regulation",
+    "family": "far",
+    "url": "https://acquisition.gov/far",
+    "keywords": [
+      "federal",
+      "acquisition",
+      "government",
+      "wide",
+      "clauses",
+      "market",
+      "research"
+    ]
+  },
+  {
+    "id": "DFARS",
+    "name": "Defense Federal Acquisition Regulation Supplement",
+    "family": "dfars",
+    "url": "https://acquisition.gov/dfars",
+    "keywords": [
+      "defense",
+      "dod",
+      "contracting",
+      "clauses"
+    ]
+  },
+  {
+    "id": "DFARSPGI",
+    "name": "DFARS Procedures Guidance and Information",
+    "family": "dfarspgi",
+    "url": "https://acquisition.gov/dfarspgi",
+    "keywords": [
+      "defense",
+      "procedures",
+      "guidance"
+    ]
+  },
+  {
+    "id": "AFARS",
+    "name": "Army Federal Acquisition Regulation Supplement",
+    "family": "afars",
+    "url": "https://acquisition.gov/afars",
+    "keywords": [
+      "army",
+      "military",
+      "acquisitions"
+    ]
+  },
+  {
+    "id": "DAFFARS",
+    "name": "Department of the Air Force Federal Acquisition Regulation Supplement",
+    "family": "daffars",
+    "url": "https://acquisition.gov/daffars",
+    "keywords": [
+      "air",
+      "force",
+      "acquisition"
+    ]
+  },
+  {
+    "id": "DAFFARS_MP",
+    "name": "Department of the Air Force Mandatory Procedures",
+    "family": "daffars",
+    "url": "https://acquisition.gov/daffars",
+    "keywords": [
+      "air",
+      "force",
+      "mandatory",
+      "procedures"
+    ]
+  },
+  {
+    "id": "NMCARS",
+    "name": "Navy Marine Corps Acquisition Regulation Supplement",
+    "family": "nmcars",
+    "url": "https://acquisition.gov/nmcars",
+    "keywords": [
+      "navy",
+      "marine",
+      "corps",
+      "procurement"
+    ]
+  },
+  {
+    "id": "DARS",
+    "name": "DISA Acquisition Regulation Supplement",
+    "family": "dars",
+    "url": "https://acquisition.gov/dars",
+    "keywords": [
+      "disa",
+      "cyber",
+      "telecommunications"
+    ]
+  },
+  {
+    "id": "DLAD",
+    "name": "Defense Logistics Acquisition Directive",
+    "family": "dlad",
+    "url": "https://acquisition.gov/dlad",
+    "keywords": [
+      "dla",
+      "logistics",
+      "supply"
+    ]
+  },
+  {
+    "id": "TRANSFARS",
+    "name": "Transportation Federal Acquisition Regulation Supplement",
+    "family": "transfars",
+    "url": "https://acquisition.gov/transfars",
+    "keywords": [
+      "defense",
+      "transportation"
+    ]
+  },
+  {
+    "id": "AGAR",
+    "name": "Agriculture Acquisition Regulation",
+    "family": "agar",
+    "url": "https://acquisition.gov/agar",
+    "keywords": [
+      "usda",
+      "agriculture"
+    ]
+  },
+  {
+    "id": "AIDAR",
+    "name": "USAID Acquisition Regulation",
+    "family": "aidar",
+    "url": "https://acquisition.gov/aidar",
+    "keywords": [
+      "usaid",
+      "foreign",
+      "aid"
+    ]
+  },
+  {
+    "id": "CAR",
+    "name": "Commerce Acquisition Regulation",
+    "family": "car",
+    "url": "https://acquisition.gov/car",
+    "keywords": [
+      "commerce",
+      "noaa",
+      "nist"
+    ]
+  },
+  {
+    "id": "DEAR",
+    "name": "Department of Energy Acquisition Regulation",
+    "family": "dear",
+    "url": "https://acquisition.gov/dear",
+    "keywords": [
+      "energy",
+      "doe"
+    ]
+  },
+  {
+    "id": "DOLAR",
+    "name": "Department of Labor Acquisition Regulation",
+    "family": "dolar",
+    "url": "https://acquisition.gov/dolar",
+    "keywords": [
+      "labor",
+      "dol"
+    ]
+  },
+  {
+    "id": "DOSAR",
+    "name": "Department of State Acquisition Regulation",
+    "family": "dosar",
+    "url": "https://acquisition.gov/dosar",
+    "keywords": [
+      "state",
+      "department"
+    ]
+  },
+  {
+    "id": "DTAR",
+    "name": "Department of the Treasury Acquisition Regulation",
+    "family": "dtar",
+    "url": "https://acquisition.gov/dtar",
+    "keywords": [
+      "treasury",
+      "tax",
+      "acquisition"
+    ]
+  },
+  {
+    "id": "EDAR",
+    "name": "Education Department Acquisition Regulation",
+    "family": "edar",
+    "url": "https://acquisition.gov/edar",
+    "keywords": [
+      "education",
+      "agency"
+    ]
+  },
+  {
+    "id": "EPAAR",
+    "name": "Environmental Protection Agency Acquisition Regulation",
+    "family": "epaar",
+    "url": "https://acquisition.gov/epaar",
+    "keywords": [
+      "epa",
+      "environmental"
+    ]
+  },
+  {
+    "id": "GSAM",
+    "name": "GSA Acquisition Manual",
+    "family": "gsam",
+    "url": "https://acquisition.gov/gsam",
+    "keywords": [
+      "gsa",
+      "administration",
+      "acquisition"
+    ]
+  },
+  {
+    "id": "HHSAR",
+    "name": "Health and Human Services Acquisition Regulation",
+    "family": "hhsar",
+    "url": "https://acquisition.gov/hhsar",
+    "keywords": [
+      "health",
+      "human",
+      "services"
+    ]
+  },
+  {
+    "id": "HSAR",
+    "name": "Homeland Security Acquisition Regulation",
+    "family": "hsar",
+    "url": "https://acquisition.gov/hsar",
+    "keywords": [
+      "dhs",
+      "homeland",
+      "security"
+    ]
+  },
+  {
+    "id": "HUDAR",
+    "name": "Housing and Urban Development Acquisition Regulation",
+    "family": "hudar",
+    "url": "https://acquisition.gov/hudar",
+    "keywords": [
+      "housing",
+      "hud"
+    ]
+  },
+  {
+    "id": "JAR",
+    "name": "Justice Acquisition Regulation",
+    "family": "jar",
+    "url": "https://acquisition.gov/jar",
+    "keywords": [
+      "doj",
+      "justice"
+    ]
+  },
+  {
+    "id": "LIFAR",
+    "name": "Life Insurance Federal Acquisition Regulation",
+    "family": "lifar",
+    "url": "https://acquisition.gov/lifar",
+    "keywords": [
+      "opm",
+      "life",
+      "insurance"
+    ]
+  },
+  {
+    "id": "NFS",
+    "name": "NASA Federal Acquisition Regulation Supplement",
+    "family": "nfs",
+    "url": "https://acquisition.gov/nfs",
+    "keywords": [
+      "nasa",
+      "space"
+    ]
+  },
+  {
+    "id": "NRCAR",
+    "name": "Nuclear Regulatory Commission Acquisition Regulation",
+    "family": "nrcar",
+    "url": "https://acquisition.gov/nrcar",
+    "keywords": [
+      "nuclear",
+      "nrc"
+    ]
+  },
+  {
+    "id": "TAR",
+    "name": "Transportation Acquisition Regulation",
+    "family": "tar",
+    "url": "https://acquisition.gov/tar",
+    "keywords": [
+      "dot",
+      "transportation"
+    ]
+  },
+  {
+    "id": "VAAR",
+    "name": "Veterans Affairs Acquisition Regulation",
+    "family": "vaar",
+    "url": "https://acquisition.gov/vaar",
+    "keywords": [
+      "va",
+      "veterans",
+      "affairs"
+    ]
+  },
+  {
+    "id": "DIAR",
+    "name": "Interior Acquisition Regulation",
+    "family": "diar",
+    "url": "https://acquisition.gov/diar",
+    "keywords": [
+      "interior",
+      "national",
+      "park"
+    ]
+  },
+  {
+    "id": "CAS",
+    "name": "Cost Accounting Standards Board Chapter 99",
+    "family": "cas",
+    "url": "https://acquisition.gov/cas",
+    "keywords": [
+      "cost",
+      "accounting",
+      "board",
+      "compliance"
+    ]
+  },
+  {
+    "id": "ECFR",
+    "name": "Electronic Code of Federal Regulations",
+    "family": "cfr",
+    "url": "https://ecfr.gov",
+    "keywords": [
+      "regulation",
+      "historical",
+      "citation",
+      "dates"
+    ]
+  },
+  {
+    "id": "FEDREGISTER",
+    "name": "Federal Register",
+    "family": "rulemaking",
+    "url": "https://federalregister.gov",
+    "keywords": [
+      "rules",
+      "notices",
+      "proposed",
+      "rules",
+      "effective",
+      "dates"
+    ]
+  },
+  {
+    "id": "GOVINFO",
+    "name": "Government Publishing Office GovInfo",
+    "family": "statutes",
+    "url": "https://govinfo.gov",
+    "keywords": [
+      "archived",
+      "cfr",
+      "statutes",
+      "compilation"
+    ]
+  },
+  {
+    "id": "USCODE",
+    "name": "United States Code House",
+    "family": "statutes",
+    "url": "https://uscode.house.gov",
+    "keywords": [
+      "federal",
+      "law",
+      "statutes",
+      "appropriations"
+    ]
+  },
+  {
+    "id": "CONGRESS",
+    "name": "Congress.gov Legislation",
+    "family": "statutes",
+    "url": "https://congress.gov",
+    "keywords": [
+      "federal",
+      "statutory",
+      "amendments",
+      "laws"
+    ]
+  },
+  {
+    "id": "SAM",
+    "name": "System for Award Management",
+    "family": "opportunities",
+    "url": "https://sam.gov",
+    "keywords": [
+      "solicitations",
+      "active",
+      "opportunities",
+      "exclusions"
+    ]
+  },
+  {
+    "id": "USASPENDING",
+    "name": "USASpending Awards",
+    "family": "awards",
+    "url": "https://usaspending.gov",
+    "keywords": [
+      "contract",
+      "awards",
+      "obligations"
+    ]
+  },
+  {
+    "id": "GAO",
+    "name": "Government Accountability Office",
+    "family": "decisions",
+    "url": "https://gao.gov",
+    "keywords": [
+      "bid",
+      "protest",
+      "decisions",
+      "audit"
+    ]
+  },
+  {
+    "id": "SBA",
+    "name": "Small Business Administration",
+    "family": "policy",
+    "url": "https://sba.gov",
+    "keywords": [
+      "small",
+      "business",
+      "set",
+      "aside",
+      "size",
+      "standards"
+    ]
+  },
+  {
+    "id": "GSA",
+    "name": "General Services Administration",
+    "family": "policy",
+    "url": "https://gsa.gov",
+    "keywords": [
+      "governmentwide",
+      "schedules",
+      "contracts"
+    ]
+  },
+  {
+    "id": "OMB",
+    "name": "White House Office of Management and Budget",
+    "family": "policy",
+    "url": "https://whitehouse.gov/omb",
+    "keywords": [
+      "omb",
+      "memos",
+      "circulars"
+    ]
+  },
+  {
+    "id": "REGULATIONS",
+    "name": "Regulations.gov",
+    "family": "rulemaking",
+    "url": "https://regulations.gov",
+    "keywords": [
+      "rulemaking",
+      "comments",
+      "docket"
+    ]
+  },
+  {
+    "id": "ARCHIVES",
+    "name": "National Archives and Records Administration",
+    "family": "historical",
+    "url": "https://archives.gov",
+    "keywords": [
+      "historical",
+      "official",
+      "records"
+    ]
+  }
+]

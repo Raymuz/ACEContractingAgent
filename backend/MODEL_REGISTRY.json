@@ -1,0 +1,83 @@
+{
+  "release_status": "NATIVE_GPU_INFERENCE_PASS_NOT_PERFORMANCE_QUALIFIED",
+  "base_model_location": "/opt/ace/models/base",
+  "models": {
+    "A_ORIGINAL": {
+      "type": "PEFT",
+      "weights_sha256": "494e92bf22d2f5f7323890ab297cb50a3fd2e1c3c64b6b11479256028916cff3",
+      "adapter_config": "models/A_ORIGINAL/adapter_config.json",
+      "rank": 16,
+      "target_modules": [
+        "q_proj",
+        "gate_proj",
+        "up_proj",
+        "v_proj",
+        "k_proj",
+        "down_proj",
+        "o_proj"
+      ],
+      "source_checkpoint": "/opt/ace/models/adapters/A_ORIGINAL"
+    },
+    "B_ORIGINAL": {
+      "type": "PEFT",
+      "weights_sha256": "2430d93b929c11b7cc4d2c03c4b27eeb045a7a90ef378caf2a9e138a4552e72b",
+      "adapter_config": "models/B_ORIGINAL/adapter_config.json",
+      "rank": 16,
+      "target_modules": [
+        "gate_proj",
+        "down_proj",
+        "up_proj",
+        "v_proj",
+        "o_proj",
+        "q_proj",
+        "k_proj"
+      ],
+      "source_checkpoint": "/opt/ace/models/adapters/B_ORIGINAL"
+    },
+    "A_CHALLENGER": {
+      "type": "PEFT",
+      "weights_sha256": "2223071149d02597ca266818d1ea1614ed2928824d8780c8547f3f6e312b0160",
+      "adapter_config": "models/A_CHALLENGER/adapter_config.json",
+      "rank": 16,
+      "target_modules": [
+        "k_proj",
+        "down_proj",
+        "q_proj",
+        "o_proj",
+        "up_proj",
+        "v_proj",
+        "gate_proj"
+      ],
+      "source_checkpoint": "/opt/ace/models/adapters/A_CHALLENGER"
+    },
+    "B_CHALLENGER": {
+      "type": "PEFT",
+      "weights_sha256": "d6e701615facee1899f19e64771a9857bd83fea385b5b417595f133a249ce39e",
+      "adapter_config": "models/B_CHALLENGER/adapter_config.json",
+      "rank": 16,
+      "target_modules": [
+        "up_proj",
+        "o_proj",
+        "k_proj",
+        "gate_proj",
+        "down_proj",
+        "q_proj",
+        "v_proj"
+      ],
+      "source_checkpoint": "/opt/ace/models/adapters/B_CHALLENGER"
+    },
+    "SFT_STUDENT": {
+      "type": "PEFT",
+      "weights_sha256": "32c3c546301690d9815852d98157fad4afea0ca8b000ea832e80db15af22adef",
+      "adapter_config": "models/SFT_STUDENT/adapter_config.json",
+      "rank": 8,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+      ],
+      "source_checkpoint": "/opt/ace/models/adapters/SFT_STUDENT"
+    }
+  }
+}
