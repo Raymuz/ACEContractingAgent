@@ -37,6 +37,9 @@ def api_auth():
 
 from ace_r5_bridge import bp as ace_r5_intelligence_bp
 app.register_blueprint(ace_r5_intelligence_bp)
+# ACE R4: native CPU job API; feature flag defaults off.
+from ace_r4_native_service import bp as ace_r4_native_bp
+app.register_blueprint(ace_r4_native_bp)
 app.extensions['ace_r5_backend_runtime'] = {'registry': registry, 'cache': _CACHE}
 
 @app.before_request

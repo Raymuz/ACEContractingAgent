@@ -1,0 +1,54 @@
+name: ACE R5 R4 — CPU Native Docker Acceptance
+on:
+  push:
+    paths:
+      - 'Dockerfile'
+      - 'backend/**'
+      - 'frontend/**'
+      - 'start.sh'
+      - '.github/workflows/ace-r5-r4-cpu-docker.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-and-import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source-only candidate
+        run: |
+          set -euo pipefail
+          test ! -e backend/ace_r4_model_provision.py
+          test -f backend/ace_r4_native_service.py
+          test -f backend/ace_r4_native_worker.py
+          test -f Dockerfile
+          ! find . -type f | grep -E '\.(safetensors|gguf|pt|bin)$'
+          head -1 Dockerfile | grep -Fx 'FROM python:3.11.11-slim-bookworm'
+      - name: Build exact native CPU image
+        run: docker build --progress=plain -t ace-r5-r4-ci:${{ github.sha }} .
+      - name: Verify exact Python and pinned imports
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --entrypoint python ace-r5-r4-ci:${{ github.sha }} -c '
+          import sys,torch,transformers,peft,accelerate,safetensors,huggingface_hub,flask,gunicorn,importlib.util
+          assert sys.version_info[:3]==(3,11,11),sys.version
+          assert torch.__version__=="2.14.1+cpu",torch.__version__
+          assert transformers.__version__=="5.23.0"
+          assert peft.__version__=="0.22.0"
+          assert accelerate.__version__=="1.16.0"
+          assert safetensors.__version__=="0.8.0"
+          assert huggingface_hub.__version__=="1.33.0"
+          assert not torch.cuda.is_available()
+          assert importlib.util.find_spec("torchao") is None
+          print("ACE_R5_R4_EXACT_DOCKER_IMPORT_PASS")'
+      - name: Verify backend import without running model
+        run: |
+          docker run --rm --network none --entrypoint python ace-r5-r4-ci:${{ github.sha }} -c '
+          import sys
+          sys.path.insert(0,"/opt/ace/backend")
+          import app
+          client=app.app.test_client()
+          r=client.get("/healthz")
+          assert r.status_code==200,(r.status_code,r.get_data(as_text=True))
+          print("ACE_R5_R4_HEALTH_IMPORT_PASS")'

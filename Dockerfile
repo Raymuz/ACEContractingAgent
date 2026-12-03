@@ -3,7 +3,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 PORT=7860
 WORKDIR /opt/ace
 COPY backend/requirements.txt /tmp/backend-requirements.txt
 COPY frontend/requirements.txt /tmp/frontend-requirements.txt
-RUN pip install --no-cache-dir -r /tmp/backend-requirements.txt -r /tmp/frontend-requirements.txt
+RUN python -m pip install --no-cache-dir torch==2.14.1+cpu --index-url https://download.pytorch.org/whl/cpu \
+ && python -m pip install --no-cache-dir -r /tmp/backend-requirements.txt -r /tmp/frontend-requirements.txt
 COPY backend/ /opt/ace/backend/
 COPY frontend/ /opt/ace/frontend/
 COPY start.sh /opt/ace/start.sh
